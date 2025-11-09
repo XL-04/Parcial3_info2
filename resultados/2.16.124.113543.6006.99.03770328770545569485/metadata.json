@@ -1,0 +1,13 @@
+{
+  "study_date": "20120920",
+  "study_time": "093420.984000",
+  "modality": "MR",
+  "description": "MULTI-center PD VB17A v3^Parkinson_gating",
+  "series_time": "100901.406000",
+  "duracion_segundos": 2081.0,
+  "shape": [
+    176,
+    256,
+    240
+  ],
+  "pixel_spacing": 
